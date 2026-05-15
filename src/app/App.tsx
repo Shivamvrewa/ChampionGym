@@ -3,8 +3,8 @@ import { Menu, X, Phone, MessageCircle, Users, Award, MapPin, Clock, Mail, Insta
 import { Hero } from './components/Hero';
 import { About } from './components/About';
 import { WorkoutPrograms } from './components/WorkoutPrograms';
-import { Trainers } from './components/Trainers';
-import { Membership } from './components/Membership';
+// import { Trainers } from './components/Trainers';
+// import { Membership } from './components/Membership';
 import { Transformation } from './components/Transformation';
 import { SocialFeed } from './components/SocialFeed';
 import { Contact } from './components/Contact';
@@ -43,8 +43,6 @@ export default function App() {
               <button onClick={() => scrollToSection('about')} className="text-white hover:text-[var(--gym-red)] transition-colors">About</button>
               <button onClick={() => scrollToSection('gallery')} className="text-white hover:text-[var(--gym-red)] transition-colors">Gallery</button>
               <button onClick={() => scrollToSection('programs')} className="text-white hover:text-[var(--gym-red)] transition-colors">Programs</button>
-              <button onClick={() => scrollToSection('trainers')} className="text-white hover:text-[var(--gym-red)] transition-colors">Trainers</button>
-              <button onClick={() => scrollToSection('membership')} className="text-white hover:text-[var(--gym-red)] transition-colors">Membership</button>
               <button onClick={() => scrollToSection('contact')} className="text-white hover:text-[var(--gym-red)] transition-colors">Contact</button>
               <button className="bg-[var(--gym-red)] hover:bg-red-700 text-white px-6 py-2.5 rounded-lg transition-all">
                 Join Now
@@ -69,8 +67,6 @@ export default function App() {
               <button onClick={() => scrollToSection('about')} className="block w-full text-left text-white hover:text-[var(--gym-red)] transition-colors py-2">About</button>
               <button onClick={() => scrollToSection('gallery')} className="block w-full text-left text-white hover:text-[var(--gym-red)] transition-colors py-2">Gallery</button>
               <button onClick={() => scrollToSection('programs')} className="block w-full text-left text-white hover:text-[var(--gym-red)] transition-colors py-2">Programs</button>
-              <button onClick={() => scrollToSection('trainers')} className="block w-full text-left text-white hover:text-[var(--gym-red)] transition-colors py-2">Trainers</button>
-              <button onClick={() => scrollToSection('membership')} className="block w-full text-left text-white hover:text-[var(--gym-red)] transition-colors py-2">Membership</button>
               <button onClick={() => scrollToSection('contact')} className="block w-full text-left text-white hover:text-[var(--gym-red)] transition-colors py-2">Contact</button>
               <button className="w-full bg-[var(--gym-red)] hover:bg-red-700 text-white px-6 py-3 rounded-lg transition-all">
                 Join Now
@@ -98,6 +94,7 @@ export default function App() {
           <WorkoutPrograms />
         </div>
 
+        {/* 
         <div id="trainers">
           <Trainers />
         </div>
@@ -105,6 +102,7 @@ export default function App() {
         <div id="membership">
           <Membership />
         </div>
+        */}
 
         <div id="transformations">
           <Transformation />
@@ -154,8 +152,6 @@ export default function App() {
                 <li><button onClick={() => scrollToSection('about')} className="text-[var(--gym-light-gray)] hover:text-[var(--gym-red)] transition-colors">About Us</button></li>
                 <li><button onClick={() => scrollToSection('gallery')} className="text-[var(--gym-light-gray)] hover:text-[var(--gym-red)] transition-colors">Gallery</button></li>
                 <li><button onClick={() => scrollToSection('programs')} className="text-[var(--gym-light-gray)] hover:text-[var(--gym-red)] transition-colors">Programs</button></li>
-                <li><button onClick={() => scrollToSection('trainers')} className="text-[var(--gym-light-gray)] hover:text-[var(--gym-red)] transition-colors">Trainers</button></li>
-                <li><button onClick={() => scrollToSection('membership')} className="text-[var(--gym-light-gray)] hover:text-[var(--gym-red)] transition-colors">Membership</button></li>
               </ul>
             </div>
 
