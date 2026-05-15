@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Menu, X, Phone, MessageCircle, Dumbbell, Users, Award, MapPin, Clock, Mail, Instagram, Youtube, Facebook } from 'lucide-react';
+import { Menu, X, Phone, MessageCircle, Users, Award, MapPin, Clock, Mail, Instagram, Youtube, Facebook } from 'lucide-react';
 import { Hero } from './components/Hero';
 import { About } from './components/About';
 import { WorkoutPrograms } from './components/WorkoutPrograms';
@@ -10,6 +10,7 @@ import { SocialFeed } from './components/SocialFeed';
 import { Contact } from './components/Contact';
 import { BMICalculator } from './components/BMICalculator';
 import { FloatingButtons } from './components/FloatingButtons';
+import { GymGallery } from './components/GymGallery';
 
 export default function App() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -29,9 +30,7 @@ export default function App() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-20">
             <div className="flex items-center gap-3">
-              <div className="bg-[var(--gym-red)] p-2 rounded-lg">
-                <Dumbbell className="w-8 h-8 text-white" />
-              </div>
+              <img src="/logo.jpeg" alt="Champion Gym Logo" className="w-12 h-12 rounded-lg object-cover" />
               <div>
                 <h1 className="text-2xl tracking-tight text-white">CHAMPION GYM 2.0</h1>
                 <p className="text-xs text-[var(--gym-light-gray)]">Rewa, Madhya Pradesh</p>
@@ -42,6 +41,7 @@ export default function App() {
             <div className="hidden md:flex items-center gap-8">
               <button onClick={() => scrollToSection('home')} className="text-white hover:text-[var(--gym-red)] transition-colors">Home</button>
               <button onClick={() => scrollToSection('about')} className="text-white hover:text-[var(--gym-red)] transition-colors">About</button>
+              <button onClick={() => scrollToSection('gallery')} className="text-white hover:text-[var(--gym-red)] transition-colors">Gallery</button>
               <button onClick={() => scrollToSection('programs')} className="text-white hover:text-[var(--gym-red)] transition-colors">Programs</button>
               <button onClick={() => scrollToSection('trainers')} className="text-white hover:text-[var(--gym-red)] transition-colors">Trainers</button>
               <button onClick={() => scrollToSection('membership')} className="text-white hover:text-[var(--gym-red)] transition-colors">Membership</button>
@@ -67,6 +67,7 @@ export default function App() {
             <div className="px-4 py-6 space-y-4">
               <button onClick={() => scrollToSection('home')} className="block w-full text-left text-white hover:text-[var(--gym-red)] transition-colors py-2">Home</button>
               <button onClick={() => scrollToSection('about')} className="block w-full text-left text-white hover:text-[var(--gym-red)] transition-colors py-2">About</button>
+              <button onClick={() => scrollToSection('gallery')} className="block w-full text-left text-white hover:text-[var(--gym-red)] transition-colors py-2">Gallery</button>
               <button onClick={() => scrollToSection('programs')} className="block w-full text-left text-white hover:text-[var(--gym-red)] transition-colors py-2">Programs</button>
               <button onClick={() => scrollToSection('trainers')} className="block w-full text-left text-white hover:text-[var(--gym-red)] transition-colors py-2">Trainers</button>
               <button onClick={() => scrollToSection('membership')} className="block w-full text-left text-white hover:text-[var(--gym-red)] transition-colors py-2">Membership</button>
@@ -87,6 +88,10 @@ export default function App() {
 
         <div id="about">
           <About />
+        </div>
+
+        <div id="gallery">
+          <GymGallery />
         </div>
 
         <div id="programs">
@@ -124,9 +129,7 @@ export default function App() {
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
             <div>
               <div className="flex items-center gap-3 mb-4">
-                <div className="bg-[var(--gym-red)] p-2 rounded-lg">
-                  <Dumbbell className="w-6 h-6 text-white" />
-                </div>
+                <img src="/logo.jpeg" alt="Champion Gym Logo" className="w-10 h-10 rounded-lg object-cover" />
                 <h3 className="text-xl text-white">CHAMPION GYM 2.0</h3>
               </div>
               <p className="text-[var(--gym-light-gray)] text-sm mb-4">
@@ -149,6 +152,7 @@ export default function App() {
               <h4 className="text-white mb-4">Quick Links</h4>
               <ul className="space-y-2">
                 <li><button onClick={() => scrollToSection('about')} className="text-[var(--gym-light-gray)] hover:text-[var(--gym-red)] transition-colors">About Us</button></li>
+                <li><button onClick={() => scrollToSection('gallery')} className="text-[var(--gym-light-gray)] hover:text-[var(--gym-red)] transition-colors">Gallery</button></li>
                 <li><button onClick={() => scrollToSection('programs')} className="text-[var(--gym-light-gray)] hover:text-[var(--gym-red)] transition-colors">Programs</button></li>
                 <li><button onClick={() => scrollToSection('trainers')} className="text-[var(--gym-light-gray)] hover:text-[var(--gym-red)] transition-colors">Trainers</button></li>
                 <li><button onClick={() => scrollToSection('membership')} className="text-[var(--gym-light-gray)] hover:text-[var(--gym-red)] transition-colors">Membership</button></li>
@@ -164,7 +168,11 @@ export default function App() {
                 </li>
                 <li className="flex items-center gap-2 text-[var(--gym-light-gray)]">
                   <Phone className="w-5 h-5 text-[var(--gym-red)]" />
-                  <span>+91 XXXXX XXXXX</span>
+                  <a href="tel:+918435723037" className="hover:text-white transition-colors">+91 84357 23037</a>
+                </li>
+                <li className="flex items-center gap-2 text-[var(--gym-light-gray)]">
+                  <MessageCircle className="w-5 h-5 text-[var(--gym-red)]" />
+                  <a href="https://wa.me/918435723037?text=Hi! I want to join Champion Gym 2.0" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">WhatsApp Us</a>
                 </li>
                 <li className="flex items-center gap-2 text-[var(--gym-light-gray)]">
                   <Mail className="w-5 h-5 text-[var(--gym-red)]" />

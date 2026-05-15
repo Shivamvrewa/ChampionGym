@@ -11,7 +11,7 @@ const trainers = [
     expertise: 'Helped 200+ clients build muscle mass',
     certifications: ['ISSA Certified', 'Nutrition Specialist'],
     instagram: '@arjun_champion',
-    whatsapp: '+91 XXXXX XXXXX'
+    whatsapp: '+91 84357 23037'
   },
   {
     id: 2,
@@ -22,7 +22,7 @@ const trainers = [
     expertise: 'Transformation specialist for women',
     certifications: ['ACE Certified', 'Yoga Instructor'],
     instagram: '@priya_fitness',
-    whatsapp: '+91 XXXXX XXXXX'
+    whatsapp: '+91 84357 23037'
   },
   {
     id: 3,
@@ -33,7 +33,7 @@ const trainers = [
     expertise: 'Powerlifting coach & athlete mentor',
     certifications: ['NSCA-CPT', 'Sports Nutrition'],
     instagram: '@vikram_strong',
-    whatsapp: '+91 XXXXX XXXXX'
+    whatsapp: '+91 84357 23037'
   },
   {
     id: 4,
@@ -44,7 +44,7 @@ const trainers = [
     expertise: 'High-intensity training expert',
     certifications: ['CrossFit L1', 'TRX Certified'],
     instagram: '@rahul_hiit',
-    whatsapp: '+91 XXXXX XXXXX'
+    whatsapp: '+91 84357 23037'
   },
   {
     id: 5,
@@ -55,7 +55,7 @@ const trainers = [
     expertise: 'Holistic fitness & meal planning',
     certifications: ['Certified Nutritionist', 'Wellness Coach'],
     instagram: '@anjali_wellness',
-    whatsapp: '+91 XXXXX XXXXX'
+    whatsapp: '+91 84357 23037'
   },
   {
     id: 6,
@@ -66,7 +66,7 @@ const trainers = [
     expertise: 'Speed, agility, and sports training',
     certifications: ['CSCS', 'Athletic Trainer'],
     instagram: '@sanjay_performance',
-    whatsapp: '+91 XXXXX XXXXX'
+    whatsapp: '+91 84357 23037'
   }
 ];
 
@@ -133,13 +133,23 @@ export function Trainers() {
                 </div>
 
                 <div className="flex gap-2">
-                  <button className="flex-1 bg-[var(--gym-red)] hover:bg-red-700 text-white py-2.5 rounded-lg transition-all flex items-center justify-center gap-2 text-sm">
+                  <a
+                    href={`https://wa.me/${trainer.whatsapp.replace(/\D/g, '')}?text=Hi! I want to train with ${trainer.name} at Champion Gym 2.0`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex-1 bg-[var(--gym-red)] hover:bg-red-700 text-white py-2.5 rounded-lg transition-all flex items-center justify-center gap-2 text-sm"
+                  >
                     <MessageCircle className="w-4 h-4" />
                     <span>WhatsApp</span>
-                  </button>
-                  <button className="bg-white/5 hover:bg-white/10 text-white p-2.5 rounded-lg border border-white/10 transition-all">
+                  </a>
+                  <a
+                    href={`https://instagram.com/${trainer.instagram.replace('@', '')}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="bg-white/5 hover:bg-white/10 text-white p-2.5 rounded-lg border border-white/10 transition-all flex items-center justify-center"
+                  >
                     <Instagram className="w-4 h-4" />
-                  </button>
+                  </a>
                 </div>
               </div>
             </div>

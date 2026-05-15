@@ -78,7 +78,7 @@ export function Contact() {
                     value={formData.phone}
                     onChange={handleChange}
                     className="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white placeholder-gray-500 focus:outline-none focus:border-[var(--gym-red)] transition-colors"
-                    placeholder="+91 XXXXX XXXXX"
+                    placeholder="+91 84357 23037"
                     required
                   />
                 </div>
@@ -151,11 +151,15 @@ export function Contact() {
                 </div>
                 <div>
                   <h4 className="text-white mb-2">Phone</h4>
-                  <p className="text-gray-400">+91 XXXXX XXXXX</p>
-                  <p className="text-gray-400">+91 XXXXX XXXXX</p>
-                  <button className="mt-3 bg-[var(--gym-red)] hover:bg-red-700 text-white px-4 py-2 rounded text-sm transition-all">
-                    Call Now
-                  </button>
+                  <a href="tel:+918435723037" className="block text-gray-400 hover:text-white mb-1">+91 84357 23037</a>
+                  <div className="mt-3 flex gap-2">
+                    <a href="tel:+918435723037" className="bg-[var(--gym-red)] hover:bg-red-700 text-white px-4 py-2 rounded text-sm transition-all inline-block">
+                      Call Now
+                    </a>
+                    <a href="https://wa.me/918435723037?text=Hi! I want to join Champion Gym 2.0" target="_blank" rel="noopener noreferrer" className="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded text-sm transition-all inline-block">
+                      WhatsApp Us
+                    </a>
+                  </div>
                 </div>
               </div>
 
